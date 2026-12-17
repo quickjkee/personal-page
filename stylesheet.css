@@ -133,10 +133,6 @@ h2 {
   padding-top: 4px;
 }
 
-.figure-publication {
-  grid-template-columns: 280px minmax(0, 1fr);
-}
-
 .thumb-wrap {
   width: 100%;
 }
